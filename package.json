@@ -1,0 +1,23 @@
+{
+  "name": "maratona",
+  "version": "1.0.0",
+  "description": "Missão 3 · Maratona — streaming de vídeo modelado em PostgreSQL",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "banco": "node scripts/banco.js",
+    "setup": "node scripts/setup.js",
+    "seed": "node scripts/seed.js",
+    "reset": "node scripts/setup.js && node scripts/seed.js",
+    "banca": "node scripts/banca.js",
+    "validar": "node scripts/validar-schema.js",
+    "requisitos": "node scripts/requisitos.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "embedded-postgres": "18.7.0-beta.19",
+    "express": "^5.1.0",
+    "pg": "^8.23.1"
+  }
+}
